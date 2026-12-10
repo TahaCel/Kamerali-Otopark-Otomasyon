@@ -34,4 +34,4 @@ Ayrıntılar için `README_KURULUM.txt` dosyasına bakın. Kısaca:
 - `bilesenler`, `Tasarımlar`: tema ve hazır tasarım sınıfları
 
 ## Not
-Proje ders kapsamında geliştirilmiştir; kodun hazırlanmasında üretken yapay zekâ (Claude) kullanılmıştır, ayrıntılar proje raporunda belirtilmiştir.
+Proje ders kapsamında geliştirilmiştir; 
